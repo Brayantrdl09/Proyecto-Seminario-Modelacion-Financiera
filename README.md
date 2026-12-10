@@ -1,6 +1,6 @@
 # Programa para calcular el precio de opciones financieras — Variante 07
 
-Proyecto del **Seminario de Modelación Financiera (SMF110601)**, ESFM–IPN.
+Proyecto del **Seminario de Modelación Financiera, ESFM–IPN.
 
 **Integrantes:** Gutierrez Vargas Luis Ivan · Ramírez De Los Reyes Angel Brayant · Ramirez Villa Nadia Lidia
 
